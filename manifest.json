@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Spazierpause",
+  "description": "Zwei persönliche Erinnerungen an deine Spazierpause in der Websoftware.",
+  "version": "1.0.0",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "spazierpause@local.codex",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": { "required": ["none"] }
+    }
+  },
+  "permissions": ["alarms", "storage", "scripting"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "background": { "scripts": ["schedule.js", "banner.js", "background.js"] },
+  "action": { "default_title": "Spazierpause einstellen" },
+  "icons": { "48": "leaf.svg", "96": "leaf.svg" },
+  "options_ui": { "page": "options.html", "open_in_tab": true }
+}

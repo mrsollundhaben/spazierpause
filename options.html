@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spazierpause – Einstellungen</title>
+  <link rel="icon" href="leaf.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="options.css">
+  <script defer src="schedule.js"></script>
+  <script defer src="options.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="leaf.svg" width="56" height="56" alt="">
+      <div>
+        <h1>Spazierpause</h1>
+        <p>Zwei kleine Pausen für frische Luft.</p>
+      </div>
+    </header>
+    <form id="settings">
+      <fieldset id="fields" disabled>
+        <div class="panel">
+          <h2>Websoftware</h2>
+          <label for="website">Adresse der Websoftware</label>
+          <input id="website" type="url" placeholder="https://arbeit.beispiel.de"
+            spellcheck="false" aria-describedby="website-help" maxlength="2048">
+          <p class="hint" id="website-help">Du kannst die Adresse aus Firefox kopieren. Der Hinweis erscheint auf dieser Website, auch wenn du dort die Seite wechselst.</p>
+        </div>
+
+        <div class="panel">
+          <h2>Deine Zeiten</h2>
+          <fieldset>
+            <legend>Arbeitstage</legend>
+            <div class="days">
+              <label><input type="checkbox" name="day" value="1"> <abbr title="Montag">Mo</abbr></label>
+              <label><input type="checkbox" name="day" value="2"> <abbr title="Dienstag">Di</abbr></label>
+              <label><input type="checkbox" name="day" value="3"> <abbr title="Mittwoch">Mi</abbr></label>
+              <label><input type="checkbox" name="day" value="4"> <abbr title="Donnerstag">Do</abbr></label>
+              <label><input type="checkbox" name="day" value="5"> <abbr title="Freitag">Fr</abbr></label>
+              <label><input type="checkbox" name="day" value="6"> <abbr title="Samstag">Sa</abbr></label>
+              <label><input type="checkbox" name="day" value="0"> <abbr title="Sonntag">So</abbr></label>
+            </div>
+          </fieldset>
+          <div class="times">
+            <label>Erste Runde <input id="first" type="time" required></label>
+            <label>Zweite Runde <input id="second" type="time" required></label>
+            <label>Feierabend <input id="end" type="time" required></label>
+          </div>
+          <p class="hint">Fällige Hinweise erscheinen beim nächsten Besuch der Websoftware am selben Arbeitstag bis zum Feierabend.</p>
+          <label class="pause"><input id="paused" type="checkbox"> Erinnerungen pausieren</label>
+        </div>
+
+        <div class="panel">
+          <h2>Grüße vom Team</h2>
+          <label for="greetings">Ein Gruß pro Zeile</label>
+          <textarea id="greetings" rows="5" maxlength="4000" required></textarea>
+          <p class="hint">Die Grüße wechseln sich ab. Du kannst sie jederzeit ändern.</p>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Speichern</button>
+          <button id="preview" type="button" class="secondary" disabled>Vorschau in Websoftware</button>
+        </div>
+      </fieldset>
+      <p class="status" id="status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>
