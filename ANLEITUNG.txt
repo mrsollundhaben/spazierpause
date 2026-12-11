@@ -3,7 +3,9 @@ Spazierpause für Firefox
 
 Zum Ausprobieren ab Firefox 140
 
-1. Entpacke die ZIP-Datei in einen Ordner.
+1. Lade spazierpause-firefox.zip aus dem GitHub-Release herunter
+   und entpacke die Datei in einen Ordner.
+   https://github.com/mrsollundhaben/spazierpause/releases/latest
 2. Öffne in Firefox den folgenden Eintrag über die Adresszeile:
    about:debugging#/runtime/this-firefox
 3. Klicke auf „Temporäres Add-on laden…“ und wähle manifest.json
@@ -33,9 +35,10 @@ Dauerhafte Installation
 
 Die Testinstallation endet beim Beenden von Firefox. Für den
 dauerhaften Einsatz mit regulärem Firefox muss das Add-on von
-Mozilla signiert werden. Dazu kann dieselbe ZIP-Datei über das
-Mozilla Add-ons Developer Hub als „unlisted“ zur Signierung
-eingereicht werden. Die erhaltene signierte XPI-Datei lässt sich
+Mozilla signiert werden. Reiche spazierpause-firefox.zip aus dem
+GitHub-Release unverändert über das Mozilla Add-ons Developer Hub
+als „unlisted“ zur Signierung ein. Beim Release-Paket liegt
+manifest.json direkt auf der obersten Ebene des ZIP-Archivs. Die erhaltene signierte XPI-Datei lässt sich
 anschließend über about:addons, Zahnrad, „Add-on aus Datei
 installieren…“ einspielen.
 
